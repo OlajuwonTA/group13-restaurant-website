@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Group 13 — enjoy authentic Nigerian meals, freshly prepared and delivered with care."
+    />
+    <meta name="theme-color" content="#123b2b" />
+    <title>Group 13 | Nigerian Restaurant</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <div class="announcement">A taste of home, freshly prepared every day.</div>
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Group 13 home"
+        ><span class="brand-mark">G</span
+        ><span>GROUP <b>13</b><small>NIGERIAN KITCHEN</small></span></a
+      >
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation"
+        aria-expanded="false"
+      >
+        ☰
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="index.html">Home</a><a href="#about">Our Story</a
+        ><a href="menu.html">Menu</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="header-cart" href="cart.html"
+        >Cart (<span data-cart-count>0</span>)</a
+      >
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <span class="eyebrow"><i></i> MADE WITH NIGERIAN LOVE</span>
+          <h1>Good food.<br /><em>Great</em> memories.</h1>
+          <p>
+            From party-style jollof to comforting soups, discover the bold
+            flavours and warm hospitality of Nigeria.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="menu.html"
+              >Explore our menu <span>→</span></a
+            ><a class="text-link" href="#about">Discover our story</a>
+          </div>
+          <div class="hero-note">
+            <span class="note-stars">★★★★★</span
+            ><span
+              ><b>Authentic Nigerian flavours</b
+              ><small>Prepared fresh, served with care</small></span
+            >
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div
+            class="hero-image"
+            role="img"
+            aria-label="A colourful Nigerian-style rice meal"
+          ></div>
+          <div class="floating-card">
+            <span class="floating-icon">✦</span
+            ><span><b>Freshly made</b><small>Every single day</small></span>
+          </div>
+          <span class="hero-stamp">TASTE<br />OF HOME</span>
+        </div>
+      </section>
+
+      <section class="trust-strip" aria-label="Restaurant highlights">
+        <div><b>01</b><span>Fresh ingredients</span></div>
+        <div><b>02</b><span>Local favourites</span></div>
+        <div><b>03</b><span>Made with care</span></div>
+        <div><b>04</b><span>Big, bold flavours</span></div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div
+          class="about-photo"
+          role="img"
+          aria-label="A freshly prepared meal"
+        ></div>
+        <div class="about-copy">
+          <span class="eyebrow">A LITTLE ABOUT US</span>
+          <h2>Bringing the taste of <em>Nigeria</em> to your table.</h2>
+          <p>
+            Group 13 is a student-designed restaurant concept celebrating the
+            meals we know and love. Our menu brings together familiar Nigerian
+            favourites, colourful ingredients and the joy of sharing good food.
+          </p>
+          <a class="text-link" href="#menu"
+            >Find your favourite dish <span>→</span></a
+          >
+        </div>
+      </section>
+
+      <section class="section menu-section" id="menu">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">FROM OUR KITCHEN</span>
+            <h2>Popular <em>dishes</em></h2>
+            <p>Explore a few favourites from our Nigerian-inspired menu.</p>
+          </div>
+          <span class="menu-count" id="menuCount">12 DISHES</span>
+        </div>
+        <div class="menu-toolbar">
+          <div class="filters" role="group" aria-label="Filter menu">
+            <button class="filter-button active" data-filter="all">
+              All dishes</button
+            ><button class="filter-button" data-filter="rice">Rice</button
+            ><button class="filter-button" data-filter="soups">
+              Soups & swallow</button
+            ><button class="filter-button" data-filter="grills">Grills</button
+            ><button class="filter-button" data-filter="sides">Sides</button
+            ><button class="filter-button" data-filter="drinks">Drinks</button>
+          </div>
+          <label class="search-box"
+            ><span>⌕</span
+            ><input
+              id="menuSearch"
+              type="search"
+              placeholder="Search dishes..."
+              aria-label="Search dishes"
+          /></label>
+        </div>
+        <div class="menu-grid" id="menuGrid" aria-live="polite"></div>
+        <p class="menu-disclaimer">
+          Food photographs are illustrative. Actual presentation may vary.
+          <a class="text-link" href="menu.html">View the full menu →</a>
+        </p>
+      </section>
+
+      <section class="order-banner">
+        <div>
+          <span class="eyebrow">YOUR NEXT FAVOURITE MEAL</span>
+          <h2>Craving something<br /><em>delicious?</em></h2>
+          <p>Choose a dish from our menu and build your order.</p>
+        </div>
+        <a class="button button-light" href="menu.html"
+          >Browse the menu <span>→</span></a
+        >
+        <div class="banner-decoration">13</div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div>
+          <span class="eyebrow">SAY HELLO</span>
+          <h2>We'd love to <em>hear from you.</em></h2>
+          <p>
+            Questions about the menu or your order? Send our team a message.
+          </p>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <label
+            >Your name<input
+              name="name"
+              type="text"
+              required
+              maxlength="80"
+              placeholder="Enter your name"
+          /></label>
+          <label
+            >Email address<input
+              name="email"
+              type="email"
+              required
+              maxlength="120"
+              placeholder="you@example.com"
+          /></label>
+          <label
+            >Message<textarea
+              name="message"
+              rows="3"
+              required
+              maxlength="600"
+              placeholder="How can we help?"
+            ></textarea>
+          </label>
+          <button class="button button-primary" type="submit">
+            Send message <span>→</span>
+          </button>
+          <p class="form-message" id="contactMessage" role="status">
+            This demo form validates your details but does not send or store
+            messages.
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand brand-footer" href="#home"
+        ><span class="brand-mark">G</span
+        ><span>GROUP <b>13</b><small>NIGERIAN KITCHEN</small></span></a
+      >
+      <p>Authentic Nigerian flavours. Unforgettable experiences.</p>
+      <span>© <span id="year"></span> Group 13. Student project.</span>
+    </footer>
+
+    <div
+      class="cart-toast"
+      id="cartToast"
+      role="status"
+      aria-live="polite"
+    ></div>
+  </body>
+</html>
